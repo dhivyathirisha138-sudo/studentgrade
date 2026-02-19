@@ -28,7 +28,7 @@ public class GradeAnalyzer {
         }
 
         // Output Results
-        System.out.println("\n--- Analysis Results ---");
+        System.out.println("\n--- grade Analysis Results ---");
         System.out.printf("Average Score: %.2f%n", average);
         System.out.println("Highest Score: " + highest);
         System.out.println("Lowest Score:  " + lowest);
@@ -47,4 +47,5 @@ public class GradeAnalyzer {
         if (score >= 60) return "D";
         return "F";
     }
+
 }
